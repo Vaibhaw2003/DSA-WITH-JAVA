@@ -80,9 +80,7 @@
 //         int a = sc.nextInt();
 //         int b = sc.nextInt();
 //         int c = sc.nextInt();
-
 //         System.out.println("Numbers = " + a + ", " + b + ", " + c);
-
 //         int avg = (a + b + c) / 3;
 //         System.out.println("Average = " + avg);
 //     }
