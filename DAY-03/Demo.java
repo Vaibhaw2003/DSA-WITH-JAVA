@@ -10,7 +10,6 @@
 //             System.out.println("Element at index " + i + ": " + arr1D[i]);
 //         }
 //         System.out.println("\n2D Array:");
-
 //         int[][] arr2D = {
 //             {1, 2, 3},
 //             {4, 5, 6},
