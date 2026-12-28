@@ -3,7 +3,6 @@
 // class Demo {
 //     public static void main(String[] args){
 //         System.out.println("Time Complexity Examples:");
-
 //         // Example 1: O(1) - Constant Time
 //         int a = 5;
 //         int b = 10;
